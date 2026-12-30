@@ -1,20 +1,20 @@
 class KafkaBackup < Formula
   desc "CLI tool for Kafka backup and restore operations"
   homepage "https://github.com/osodevops/kafka-backup"
-  version "0.31.2"
+  version "0.32.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/osodevops/kafka-backup/releases/download/v0.31.2/kafka-backup-cli-aarch64-apple-darwin.tar.xz"
-      sha256 "2a0cf0cf305fdfc5b368f521dc7966dc481e4e4ab2c1bf15566b963cc57299de"
+      url "https://github.com/osodevops/kafka-backup/releases/download/v0.32.0/kafka-backup-cli-aarch64-apple-darwin.tar.xz"
+      sha256 "ad7a4f62bfcbb7e86aa845615d4249a8319ad34179bacda9ae458f7865caf019"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/osodevops/kafka-backup/releases/download/v0.31.2/kafka-backup-cli-x86_64-apple-darwin.tar.xz"
-      sha256 "5d80e5e1403954d403c88754dbfaea55cd90c052cee38bf670d83d1fa338a937"
+      url "https://github.com/osodevops/kafka-backup/releases/download/v0.32.0/kafka-backup-cli-x86_64-apple-darwin.tar.xz"
+      sha256 "65ea193d32dfc20715df6a1fa7b46381026d72d387d241d5bee687f61932c75b"
     end
   end
   if OS.linux? && Hardware::CPU.intel?
-    url "https://github.com/osodevops/kafka-backup/releases/download/v0.31.2/kafka-backup-cli-x86_64-unknown-linux-gnu.tar.xz"
-    sha256 "b3882eb3ad73d7998833196e60e94271933fdcb36320c11c52ccfe9a9d6e9cee"
+    url "https://github.com/osodevops/kafka-backup/releases/download/v0.32.0/kafka-backup-cli-x86_64-unknown-linux-gnu.tar.xz"
+    sha256 "d4635179be801bd19127b995dcf000a78f2d6842d503c0c22b060b3fe50452bc"
   end
   license "MIT"
 
