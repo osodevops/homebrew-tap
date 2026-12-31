@@ -5,23 +5,23 @@ class TeamsCli < Formula
 
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/osodevops/ms-teams-cli/releases/download/v0.14.0/teams-v0.14.0-aarch64-apple-darwin.tar.gz"
-      sha256 "3a787dfd37dadf386f7138f3104c407a833e4ba0523b17552804846cff23cb5f"
+      url "https://github.com/osodevops/ms-teams-cli/releases/download/v0.15.0/teams-v0.15.0-aarch64-apple-darwin.tar.gz"
+      sha256 "42162c9e6be5071f5f720043f4959b4d449c6ff247bba743e2aa8605daf4ee0d"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/osodevops/ms-teams-cli/releases/download/v0.14.0/teams-v0.14.0-x86_64-apple-darwin.tar.gz"
-      sha256 "1c7ed9b57e6414aaa158444823037a3cfd1fb55424ea80ab90a41f9bfe50b6a4"
+      url "https://github.com/osodevops/ms-teams-cli/releases/download/v0.15.0/teams-v0.15.0-x86_64-apple-darwin.tar.gz"
+      sha256 "5137df33036fd0e68ae3d2f1bac4e5a5d67700374ebe9e5042ffd5cd8a3f408c"
     end
   end
 
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/osodevops/ms-teams-cli/releases/download/v0.14.0/teams-v0.14.0-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "3418fc90296bf5f660468ecd952b84700f4e99f8e54442f86d2c65401dde140f"
+      url "https://github.com/osodevops/ms-teams-cli/releases/download/v0.15.0/teams-v0.15.0-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "d149eae2c955c289a1a3902aff9efcafb20bb804c270d3f132e495de5abbf11c"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/osodevops/ms-teams-cli/releases/download/v0.14.0/teams-v0.14.0-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "25813da8902d10f17a41f3f69923c03654ffd62d9bf9df6ff02c424584044d20"
+      url "https://github.com/osodevops/ms-teams-cli/releases/download/v0.15.0/teams-v0.15.0-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "b947d6b6e3b7ce9f830085f2be9569de5e03dac3287d255672c7802fcb111d6a"
     end
   end
 
